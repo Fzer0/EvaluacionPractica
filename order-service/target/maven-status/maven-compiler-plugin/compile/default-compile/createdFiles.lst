@@ -1,0 +1,6 @@
+com\example\demo\service\OrderService.class
+com\example\demo\controller\OrderController.class
+com\example\demo\entity\Order.class
+com\example\demo\client\NotificationClient.class
+com\example\demo\OrderServiceApplication.class
+com\example\demo\repository\OrderRepository.class

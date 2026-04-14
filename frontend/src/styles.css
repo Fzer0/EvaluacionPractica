@@ -1,0 +1,13 @@
+@import 'bootstrap/dist/css/bootstrap.min.css';
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #f4f7fb 0%, #edf2f9 100%);
+  font-family: "Segoe UI", Arial, sans-serif;
+}

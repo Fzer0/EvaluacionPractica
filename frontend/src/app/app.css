@@ -1,0 +1,134 @@
+:host {
+  display: block;
+}
+
+.hero-panel {
+  padding: 2rem;
+  border-radius: 1.5rem;
+  background:
+    radial-gradient(circle at top right, rgba(13, 110, 253, 0.14), transparent 28%),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.96), rgba(244, 248, 255, 0.96));
+  border: 1px solid rgba(13, 110, 253, 0.08);
+  box-shadow: 0 24px 60px rgba(31, 41, 55, 0.08);
+}
+
+.eyebrow,
+.section-label {
+  display: inline-block;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #0d6efd;
+}
+
+.stats-card {
+  padding: 1.5rem;
+  border-radius: 1.25rem;
+  background: #0d6efd;
+  color: #ffffff;
+  box-shadow: 0 18px 36px rgba(13, 110, 253, 0.28);
+}
+
+.stats-label {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  opacity: 0.82;
+}
+
+.stats-value {
+  font-size: 3rem;
+  line-height: 1;
+  font-weight: 700;
+  margin: 0.4rem 0;
+}
+
+.stats-note {
+  opacity: 0.88;
+}
+
+.app-card {
+  border-radius: 1.25rem;
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: 0 20px 50px rgba(31, 41, 55, 0.08) !important;
+}
+
+.form-control {
+  border-radius: 0.9rem;
+  border-color: #d8e2f1;
+  padding: 0.9rem 1rem;
+  box-shadow: none;
+}
+
+.form-control:focus {
+  border-color: #86b7fe;
+  box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.12);
+}
+
+.submit-btn,
+.refresh-btn,
+.loading-box,
+.empty-box,
+.status-badge {
+  border-radius: 0.9rem;
+}
+
+.submit-btn {
+  background: linear-gradient(135deg, #0d6efd, #3d8bfd);
+  border: none;
+  box-shadow: 0 14px 28px rgba(13, 110, 253, 0.24);
+}
+
+.submit-btn:hover {
+  background: linear-gradient(135deg, #0b5ed7, #2f7ef5);
+}
+
+.refresh-btn {
+  padding-inline: 1rem;
+}
+
+.orders-table thead th {
+  color: #6b7280;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+  border-bottom-width: 1px;
+}
+
+.orders-table td,
+.orders-table th {
+  vertical-align: middle;
+  padding-top: 0.9rem;
+  padding-bottom: 0.9rem;
+}
+
+.orders-table tbody tr:hover {
+  background: rgba(13, 110, 253, 0.04);
+}
+
+.status-badge {
+  padding: 0.55rem 0.85rem;
+  background: rgba(25, 135, 84, 0.12);
+  color: #198754;
+}
+
+.loading-box {
+  background: #f8fafc;
+  color: #475569;
+}
+
+.empty-box {
+  background: #eef4ff;
+  color: #36527a;
+}
+
+@media (max-width: 991px) {
+  .hero-panel {
+    padding: 1.5rem;
+  }
+
+  .stats-value {
+    font-size: 2.4rem;
+  }
+}
